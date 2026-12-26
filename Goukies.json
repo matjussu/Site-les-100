@@ -924,9 +924,9 @@
   {
     "id": "le-02",
     "nom": "Le 02",
-    "description": "Le gookie du mois de Janvier ! Une touche citronnée subtile pour un Goukie gourmand.",
+    "description": "Un Goukie moelleux au citron, surmonté d'un lemon curd maison.",
     "images": [
-      "goukie_images/02.png"
+      "goukie_images/02.webp"
     ],
     "categorie": "insolites",
     "ingredients": [
@@ -1518,10 +1518,10 @@
   {
     "id": "le-21",
     "nom": "Le 21",
-    "description": "Un goukie d'hiver chaleureux, 100 % marron. Un cœur généreux, moelleux, réconfortant, intensément gourmand.",
+    "description": "Un Goukie fondant à la châtaigne, avec un coeur généreux aux marrons.",
     "images": [
-      "goukie_images/21.png",
-      "goukie_images/21-2.png"
+      "goukie_images/21.webp",
+      "goukie_images/21-2.webp"
     ],
     "categorie": "insolites",
     "ingredients": [

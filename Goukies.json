@@ -924,9 +924,9 @@
   {
     "id": "le-02",
     "nom": "Le 02",
-    "description": "Le gookie du mois de Janvier ! Une touche citronnée subtile pour un Goukie gourmand.",
+    "description": "Un goukie citron bio, moelleux et fondant, surmonté d'un lemon curd maison, frais et délicatement acidulé.",
     "images": [
-      "goukie_images/02.png"
+      "goukie_images/02.webp"
     ],
     "categorie": "insolites",
     "ingredients": [
@@ -1520,8 +1520,8 @@
     "nom": "Le 21",
     "description": "Un goukie d'hiver chaleureux, 100 % marron. Un cœur généreux, moelleux, réconfortant, intensément gourmand.",
     "images": [
-      "goukie_images/21.png",
-      "goukie_images/21-2.png"
+      "goukie_images/21.webp",
+      "goukie_images/21-2.webp"
     ],
     "categorie": "insolites",
     "ingredients": [
